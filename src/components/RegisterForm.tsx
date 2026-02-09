@@ -1,6 +1,6 @@
 import { Box, Button, TextField, Typography, Alert } from "@mui/material";
 import { Formik, Form, ErrorMessage } from "formik";
-import { RegisterSchema } from "../schemas/registerSchema";
+import { RegisterSchema } from "../schemas/RegisterSchema";
 import { toFormikValidationSchema } from "zod-formik-adapter";
 
 interface RegisterFormProps {
