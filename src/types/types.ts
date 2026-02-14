@@ -36,3 +36,9 @@ export const initialState: UserState = {
   name: null,
   token: null,
 };
+
+export interface PostsResponse {
+  posts: Post[];
+  page: number;
+  lastPage: number;
+}
